@@ -21,7 +21,7 @@ Here we release the version compatible for commercial x86 platform supporting ou
 - Minimum requirement of environment (C, LAPACKE and MPI)
 - Common models, including system-bath models, LVCMs and scattering models.
 
-# Ongoing developments
+## Ongoing developments
 
 Recent development may include
 
