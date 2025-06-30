@@ -15,6 +15,15 @@ Here we release the version compatible for commercial x86 platform supporting ou
 - Minimum requirement of environment (C, LAPACKE and MPI)
 - Common models, including system-bath models, LVCMs and scattering models.
 
+Recent development may include
+
+- [ ] A documentation and a clean "release" version of hNaF.
+- [ ] Build by cmake.
+- [ ] A more abstract task manager with more layers enabling implementation of coupled trajectories dynamics.
+- [ ] Support for orbital-based nonadiabatic dynamics.
+- [ ] A JSON parser.
+- [ ] Support of *ab initio* and machine learning potentials of real chemical and physical systems.
+
 Related papers:
 
 - Baihua Wu, Bingqi Li, Xin He, Xiangsong Cheng, Jiajun Ren, Jian Liu<sup>*</sup>, "Nonadiabatic Field: A Conceptually Novel Approach for Nonadiabatic Quantum Molecular Dynamics", Journal of Chemical Theory and Computation, 21(8), 3775-3813 (2025) [[https://doi.org/10.1021/acs.jctc.5c00181](https://pubs.acs.org/doi/10.1021/acs.jctc.5c00181)]
